@@ -55,7 +55,7 @@
     "electron": "^39.2.7",
     "electron-devtools-installer": "^4.0.0",
     "electron-playwright-helpers": "^2.0.1",
-    "jsdom": "^27.3.0",
+    "jsdom": "^28.1.0",
     "tailwindcss": "^4.1.18",
     "ts-node": "^10.9.2",
     "typedoc": "^0.28.14",
